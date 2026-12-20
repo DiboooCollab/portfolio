@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="description" content="Transferable skills and competency gaps of Muhammad Adib against his selected career.">
+   <meta name="robots" content="index, follow">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.jpg" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Skills Assessment | Adib E-Portfolio</title>
+</head>
+<body>
+   <!-- To change a skill level, change BOTH numbers: the text (70%) and --level: 70% -->
+
+   <!-- READING PROGRESS BAR -->
+   <div class="progress" id="progress"></div>
+
+   <!--==================== HEADER & NAV ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="index.html" class="nav__logo">Muhammad Adib <span>081884</span></a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li><a href="index.html" class="nav__link">Home</a></li>
+               <li><a href="career.html" class="nav__link">Career Exploration</a></li>
+               <li><a href="skills.html" class="nav__link">Skills Assessment</a></li>
+               <li><a href="development.html" class="nav__link">Development Plan</a></li>
+               <li><a href="evidence.html" class="nav__link">Evidence</a></li>
+               <li><a href="reflection.html" class="nav__link">Reflection</a></li>
+            </ul>
+
+            <!-- Close -->
+            <button class="nav__close" id="nav-close" aria-label="Close menu">
+               <i class="ri-close-large-line"></i>
+            </button>
+         </div>
+
+         <!-- Toggle -->
+         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <i class="ri-menu-line"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!-- CUSTOM CURSOR -->
+      <div class="cursor" id="cursor"></div>
+
+      <!--==================== PAGE HERO ====================-->
+      <section class="page-hero section">
+         <div class="blob-small"></div>
+         <div class="blob-small"></div>
+
+         <div class="page-hero__container container">
+            <span class="page-hero__count">03 <span>/ 06</span></span>
+            <h1 class="page-hero__title">Skills <span>Assessment</span></h1>
+            <p class="page-hero__intro">I can build web systems, but can I protect them? Here I compare my skills with what a Web Application Security Specialist needs.</p>
+
+            <!-- On this page -->
+            <div class="chips">
+               <a href="#current" class="chip"><i class="ri-bar-chart-box-line"></i> Current Skills</a>
+               <a href="#academic" class="chip"><i class="ri-graduation-cap-line"></i> From My Studies</a>
+               <a href="#gaps" class="chip"><i class="ri-scales-3-line"></i> Competency Gaps</a>
+               <a href="#summary" class="chip"><i class="ri-contrast-2-line"></i> Strengths &amp; Improvements</a>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== CURRENT / TRANSFERABLE SKILLS  (Rubric E) ====================-->
+      <section class="skills section" id="current">
+         <span class="section__label">Current Skills</span>
+         <h2 class="section__title">
+            My <span>Transferable</span> Skills
+         </h2>
+         <p class="section__intro container">
+            How I rated myself: 10% = just starting, 25% = I know the theory, 50% = I can do it with guidance, 75% = I have used it in a project, 100% = I could teach it.
+         </p>
+
+         <div class="bars__container container grid">
+            <article class="skills__card bars__card">
+               <h3 class="skills__title"><i class="ri-terminal-box-line"></i> Technical</h3>
+               <div class="bars">
+                  <div class="bar">
+                     <div class="bar__head"><span>HTML, CSS and JavaScript</span><span class="bar__value">75%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 75%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>PHP</span><span class="bar__value">75%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 75%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>MySQL database</span><span class="bar__value">70%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 70%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Flutter and Firebase</span><span class="bar__value">65%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 65%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Python</span><span class="bar__value">40%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 40%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Basic networking</span><span class="bar__value">40%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 40%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Web security testing</span><span class="bar__value">10%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 10%"></div></div>
+                  </div>
+               </div>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card bars__card">
+               <h3 class="skills__title"><i class="ri-user-star-line"></i> Soft Skills</h3>
+               <div class="bars">
+                  <div class="bar">
+                     <div class="bar__head"><span>Problem solving</span><span class="bar__value">75%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 75%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Teamwork</span><span class="bar__value">75%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 75%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Report writing</span><span class="bar__value">70%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 70%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Communication</span><span class="bar__value">60%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 60%"></div></div>
+                  </div>
+                  <div class="bar">
+                     <div class="bar__head"><span>Time management</span><span class="bar__value">55%</span></div>
+                     <div class="bar__track"><div class="bar__fill" style="--level: 55%"></div></div>
+                  </div>
+               </div>
+               <div class="blob-big"></div>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== FROM MY STUDIES ====================-->
+      <section class="academic section" id="academic">
+         <span class="section__label">From My Studies</span>
+         <h2 class="section__title">
+            Where My Skills <span>Came From</span>
+         </h2>
+
+         <div class="info__container container grid">
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-smartphone-line"></i> Parcel System</h3>
+               <p class="card__text">From CSD20103 Mobile Application Framework. I learned to set up login with Firebase, separate admin and student roles, and show data in real time. This supports <strong>authentication and access control</strong>.</p>
+               <div class="blob-big"></div>
+            </article>
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-store-2-line"></i> Smart Inventory System</h3>
+               <p class="card__text">I learned how web forms, PHP and a MySQL database work together to manage products, orders and sales. This supports <strong>finding weaknesses in web code</strong>, because I know where user input goes.</p>
+               <div class="blob-big"></div>
+            </article>
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-cpu-line"></i> Smart Pet Feeder</h3>
+               <p class="card__text">I learned how a device, a website and Telegram send data to each other over Wi-Fi. This supports <strong>seeing a system as connected parts</strong>, where each connection can be a risk.</p>
+               <div class="blob-big"></div>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== COMPETENCY GAP TABLE  (Rubric E format) ====================-->
+      <section class="gaps section" id="gaps">
+         <span class="section__label">Competency Gaps</span>
+         <h2 class="section__title">
+            Me vs. <span>The Career</span>
+         </h2>
+         <p class="section__intro container">
+            My strength is development. My biggest gaps are in security. Each gap has a number (G1 to G5) that I use again in my Development Plan.
+         </p>
+
+         <div class="table__container container">
+            <div class="table__wrapper">
+               <table class="table">
+                  <thead>
+                     <tr>
+                        <th>Career Requirement</th>
+                        <th>My Current Capability</th>
+                        <th>Evidence</th>
+                        <th>Gap</th>
+                        <th>Improvement Needed</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     <tr>
+                        <td>Web development</td>
+                        <td>Intermediate</td>
+                        <td>Smart Inventory System (PHP and MySQL); this portfolio website</td>
+                        <td><span class="gap-tag">None</span></td>
+                        <td>Keep building, and add security from the start</td>
+                     </tr>
+                     <tr>
+                        <td><strong>G1.</strong> Web security testing (Burp Suite, OWASP ZAP)</td>
+                        <td>Just starting</td>
+                        <td>I have tested features, but I have not used security testing tools yet</td>
+                        <td><span class="gap-tag">Major</span></td>
+                        <td>Practise in guided labs, then test my own system</td>
+                     </tr>
+                     <tr>
+                        <td><strong>G2.</strong> Secure coding</td>
+                        <td>Intermediate in coding, beginner in security</td>
+                        <td>Smart Inventory System: it works, but passwords were not hashed and the login query was not safe</td>
+                        <td><span class="gap-tag">Major</span></td>
+                        <td>Use password hashing, prepared statements and login checks on every page</td>
+                     </tr>
+                     <tr>
+                        <td><strong>G3.</strong> Networking and protocols (HTTP, TLS, DNS)</td>
+                        <td>Beginner</td>
+                        <td>CSA30203 Computer Network Security; Wi-Fi communication in Smart Pet Feeder</td>
+                        <td><span class="gap-tag">Moderate</span></td>
+                        <td>Practise capturing and reading network traffic</td>
+                     </tr>
+                     <tr>
+                        <td><strong>G4.</strong> Scripting with Python</td>
+                        <td>Beginner</td>
+                        <td>I have used Python, but I have not written a security script</td>
+                        <td><span class="gap-tag">Moderate</span></td>
+                        <td>Write small scripts that check a website for common problems</td>
+                     </tr>
+                     <tr>
+                        <td><strong>G5.</strong> Security reporting</td>
+                        <td>Intermediate in project reports</td>
+                        <td>Parcel System report, including its security section</td>
+                        <td><span class="gap-tag">Minor</span></td>
+                        <td>Learn to report a weakness with its risk level, proof and fix</td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== STRENGTHS & AREAS FOR IMPROVEMENT ====================-->
+      <section class="summary section" id="summary">
+         <span class="section__label">Strengths &amp; Improvements</span>
+         <h2 class="section__title">
+            The <span>Honest</span> Summary
+         </h2>
+
+         <div class="duo container grid">
+            <article class="duo__card duo__card--good">
+               <h3 class="duo__title"><i class="ri-thumb-up-line"></i> Current Strengths</h3>
+               <ul class="card__bullets">
+                  <li>I have worked on web, mobile and IoT systems, so I understand what I will be testing.</li>
+                  <li>I know how data moves from a form to the server and into the database.</li>
+                  <li>I have used different user roles in more than one project.</li>
+                  <li>I can explain a system clearly in a written report.</li>
+               </ul>
+            </article>
+
+            <article class="duo__card duo__card--work">
+               <h3 class="duo__title"><i class="ri-tools-line"></i> Areas for Improvement</h3>
+               <ul class="card__bullets">
+                  <li>I am new to security and have not used security testing tools yet.</li>
+                  <li>I usually check that a feature works, not that it cannot be misused.</li>
+                  <li>My older PHP code has security mistakes that I still need to fix.</li>
+                  <li>My Python is basic, so I need more practice before I can automate checks.</li>
+               </ul>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== PAGE NAVIGATION (prev / next) ====================-->
+      <nav class="page-nav container" aria-label="Portfolio pages">
+         <a href="career.html" class="page-nav__card page-nav__card--prev">
+            <span class="page-nav__label"><i class="ri-arrow-left-line"></i> Previous</span>
+            <span class="page-nav__title">Career Exploration</span>
+         </a>
+         <a href="development.html" class="page-nav__card page-nav__card--next">
+            <span class="page-nav__label">Next <i class="ri-arrow-right-line"></i></span>
+            <span class="page-nav__title">Development Plan</span>
+         </a>
+      </nav>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <h2 class="footer__title">
+            CSA30203 Special Topics in <span>Computer Network Security</span>
+         </h2>
+
+         <div class="footer__content grid">
+            <ul class="footer__links">
+               <li><a href="career.html" class="footer__link">Careers</a></li>
+               <li><a href="skills.html" class="footer__link">Skills</a></li>
+               <li><a href="development.html" class="footer__link">Plan</a></li>
+               <li><a href="evidence.html" class="footer__link">Evidence</a></li>
+               <li><a href="reflection.html" class="footer__link">Reflection</a></li>
+            </ul>
+            <div class="footer__social">
+               <a href="https://github.com/DiboooCollab" target="_blank" rel="noopener" class="footer__social-link" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+               <a href="https://www.linkedin.com/in/muhammad-adib-a70088267/" target="_blank" rel="noopener" class="footer__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+            </div>
+         </div>
+
+         <span class="footer__copy">
+            &#169; <span id="footer-year"></span> Muhammad Adib (081884). Individual E-Portfolio.
+         </span>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <!--=============== SCROLLREVEAL ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+</html>

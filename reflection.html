@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="description" content="Personal reflection and commitment of Muhammad Adib.">
+   <meta name="robots" content="index, follow">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.jpg" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Reflection | Adib E-Portfolio</title>
+</head>
+<body>
+
+   <!-- READING PROGRESS BAR -->
+   <div class="progress" id="progress"></div>
+
+   <!--==================== HEADER & NAV ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="index.html" class="nav__logo">Muhammad Adib <span>081884</span></a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li><a href="index.html" class="nav__link">Home</a></li>
+               <li><a href="career.html" class="nav__link">Career Exploration</a></li>
+               <li><a href="skills.html" class="nav__link">Skills Assessment</a></li>
+               <li><a href="development.html" class="nav__link">Development Plan</a></li>
+               <li><a href="evidence.html" class="nav__link">Evidence</a></li>
+               <li><a href="reflection.html" class="nav__link">Reflection</a></li>
+            </ul>
+
+            <!-- Close -->
+            <button class="nav__close" id="nav-close" aria-label="Close menu">
+               <i class="ri-close-large-line"></i>
+            </button>
+         </div>
+
+         <!-- Toggle -->
+         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <i class="ri-menu-line"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!-- CUSTOM CURSOR -->
+      <div class="cursor" id="cursor"></div>
+
+      <!--==================== PAGE HERO ====================-->
+      <section class="page-hero section">
+         <div class="blob-small"></div>
+         <div class="blob-small"></div>
+
+         <div class="page-hero__container container">
+            <span class="page-hero__count">06 <span>/ 06</span></span>
+            <h1 class="page-hero__title">Personal <span>Reflection</span></h1>
+            <p class="page-hero__intro">I started this portfolio as a student who wants to build websites. I finish it knowing that I must also learn to protect them.</p>
+
+            <!-- On this page -->
+            <div class="chips">
+               <a href="#questions" class="chip"><i class="ri-question-answer-line"></i> My Reflection</a>
+               <a href="#commitment" class="chip"><i class="ri-footprint-line"></i> My Commitment</a>
+               <a href="#contact" class="chip"><i class="ri-mail-send-line"></i> Contact</a>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== REFLECTION QUESTIONS  (Rubric G) ====================-->
+      <section class="reflection section" id="questions">
+         <span class="section__label">My Reflection</span>
+         <h2 class="section__title">
+            Looking <span>Back</span>
+         </h2>
+
+         <div class="reflection__container container grid">
+            <article class="testimonials__card reflection__card">
+               <i class="ri-lightbulb-flash-line reflection__icon"></i>
+               <h3 class="testimonials__name">What did I learn about my selected career?</h3>
+               <p class="testimonials__description">I learned that a Web Application Security Specialist does much more than attack websites. The work includes checking code, writing reports and helping developers fix problems. This means web development is a way into the career, not a different path.</p>
+               <p class="testimonials__description">I also saw that many security adverts ask for several years of experience. So my realistic path is to start as a web developer, write secure code, and move into security step by step.</p>
+            </article>
+            <article class="testimonials__card reflection__card">
+               <i class="ri-shield-check-line reflection__icon"></i>
+               <h3 class="testimonials__name">How has my understanding of network security changed?</h3>
+               <p class="testimonials__description">Now I see that network security is also the job of the developer. A firewall has to let normal web traffic in, so a mistake in my code can be reached by anyone who can open the website.</p>
+               <p class="testimonials__description">My own Smart Inventory System showed me this. The login page looked fine, but the code saved the password in a cookie and put user input straight into the SQL query.</p>
+            </article>
+            <article class="testimonials__card reflection__card">
+               <i class="ri-hand-heart-line reflection__icon"></i>
+               <h3 class="testimonials__name">Which of my existing skills could help me enter this career?</h3>
+               <p class="testimonials__description">My strength is development. I know how a form, the server and the database work together, so when I read about SQL injection, I can find the exact line in my own project where it could happen.</p>
+               <p class="testimonials__description">I have also worked with different user roles, project reports and teamwork. In November 2026, I joined the Malaysia Testing Cup. </p>
+            </article>
+            <article class="testimonials__card reflection__card">
+               <i class="ri-error-warning-line reflection__icon"></i>
+               <h3 class="testimonials__name">What is my most important competency gap?</h3>
+               <p class="testimonials__description">My biggest gap is web security testing. I have no real experience with security tools such as Burp Suite or OWASP ZAP, and I have never completed a full security test. I rated myself 10% because that is the honest level.</p>
+               <p class="testimonials__description">This gap matters most because I cannot protect a website if I do not know how to check it. I usually tested whether a feature worked, not whether someone could misuse it.</p>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== COMMITMENT  (Rubric G: first action) ====================-->
+      <section class="commit section" id="commitment">
+         <div class="commit__container container">
+            <span class="section__label">My Commitment</span>
+            <h2 class="commit__title">The first action I am committing to</h2>
+            <p class="commit__action">"I will make the login of my Smart Inventory System safe, with hashed passwords and prepared statements."</p>
+
+            <div class="commit__meta">
+               <span><i class="ri-calendar-line"></i> Start: Monday, 4 January 2027</span>
+               <span><i class="ri-checkbox-circle-line"></i> Proof: before and after code screenshots, added to my Evidence page</span>
+               <span><i class="ri-flag-line"></i> Finish: 28 February 2027</span>
+            </div>
+
+            <p class="commit__sign">Muhammad Adib</p>
+            <div class="blob-big"></div>
+         </div>
+      </section>
+
+      <!--==================== CONTACT ====================-->
+      <section class="contact section" id="contact">
+         <span class="section__label">Contact</span>
+         <h2 class="section__title">
+            Let's <span>Connect</span>
+         </h2>
+
+         <div class="info__container container grid">
+            <div class="skills__card">
+               <h3 class="contact__title"><i class="ri-mail-line"></i> Email</h3>
+               <a href="mailto:madibooo29@gmail.com" class="contact__address">madibooo29@gmail.com</a>
+            </div>
+
+            <div class="skills__card">
+               <h3 class="contact__title"><i class="ri-linkedin-box-line"></i> LinkedIn</h3>
+               <a href="https://www.linkedin.com/in/muhammad-adib-a70088267/" target="_blank" rel="noopener" class="contact__address">Muhammad Adib</a>
+            </div>
+
+            <div class="skills__card">
+               <h3 class="contact__title"><i class="ri-map-pin-line"></i> Location</h3>
+               <a href="https://www.google.com/maps/search/?api=1&query=Universiti+Sultan+Zainal+Abidin" target="_blank" class="contact__address">
+                  Universiti Sultan Zainal Abidin, Kuala Terengganu, Malaysia
+               </a>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== PAGE NAVIGATION (prev / next) ====================-->
+      <nav class="page-nav container" aria-label="Portfolio pages">
+         <a href="evidence.html" class="page-nav__card page-nav__card--prev">
+            <span class="page-nav__label"><i class="ri-arrow-left-line"></i> Previous</span>
+            <span class="page-nav__title">Evidence</span>
+         </a>
+         <a href="index.html" class="page-nav__card page-nav__card--next">
+            <span class="page-nav__label">Back to start <i class="ri-arrow-right-line"></i></span>
+            <span class="page-nav__title">Home</span>
+         </a>
+      </nav>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <h2 class="footer__title">
+            CSA30203 Special Topics in <span>Computer Network Security</span>
+         </h2>
+
+         <div class="footer__content grid">
+            <ul class="footer__links">
+               <li><a href="career.html" class="footer__link">Careers</a></li>
+               <li><a href="skills.html" class="footer__link">Skills</a></li>
+               <li><a href="development.html" class="footer__link">Plan</a></li>
+               <li><a href="evidence.html" class="footer__link">Evidence</a></li>
+               <li><a href="reflection.html" class="footer__link">Reflection</a></li>
+            </ul>
+
+            <div class="footer__social">
+               <a href="https://github.com/DiboooCollab" target="_blank" rel="noopener" class="footer__social-link" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+               <a href="https://www.linkedin.com/in/muhammad-adib-a70088267/" target="_blank" rel="noopener" class="footer__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+            </div>
+         </div>
+
+         <span class="footer__copy">
+            &#169; <span id="footer-year"></span> Muhammad Adib (081884). Individual E-Portfolio.
+         </span>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <!--=============== SCROLLREVEAL ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+</html>

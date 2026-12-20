@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="description" content="Personal career development plan of Muhammad Adib.">
+   <meta name="robots" content="index, follow">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.jpg" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Development Plan | Adib E-Portfolio</title>
+</head>
+<body>
+   <!-- READING PROGRESS BAR -->
+   <div class="progress" id="progress"></div>
+
+   <!--==================== HEADER & NAV ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="index.html" class="nav__logo">Muhammad Adib <span>081884</span></a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li><a href="index.html" class="nav__link">Home</a></li>
+               <li><a href="career.html" class="nav__link">Career Exploration</a></li>
+               <li><a href="skills.html" class="nav__link">Skills Assessment</a></li>
+               <li><a href="development.html" class="nav__link">Development Plan</a></li>
+               <li><a href="evidence.html" class="nav__link">Evidence</a></li>
+               <li><a href="reflection.html" class="nav__link">Reflection</a></li>
+            </ul>
+
+            <!-- Close -->
+            <button class="nav__close" id="nav-close" aria-label="Close menu">
+               <i class="ri-close-large-line"></i>
+            </button>
+         </div>
+
+         <!-- Toggle -->
+         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <i class="ri-menu-line"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!-- CUSTOM CURSOR -->
+      <div class="cursor" id="cursor"></div>
+
+      <!--==================== PAGE HERO ====================-->
+      <section class="page-hero section">
+         <div class="blob-small"></div>
+         <div class="blob-small"></div>
+
+         <div class="page-hero__container container">
+            <span class="page-hero__count">04 <span>/ 06</span></span>
+            <h1 class="page-hero__title">Development <span>Plan</span></h1>
+            <p class="page-hero__intro">My path from web developer to Web Application Security Specialist, planned around 4 hours of security study a week and free courses first.</p>
+
+            <!-- On this page -->
+            <div class="chips">
+               <a href="#plan" class="chip"><i class="ri-table-line"></i> Action Plan</a>
+               <a href="#certs" class="chip"><i class="ri-award-line"></i> Certifications</a>
+               <a href="#tools" class="chip"><i class="ri-tools-line"></i> Tools</a>
+               <a href="#goals" class="chip"><i class="ri-flag-2-line"></i> Goals</a>
+               <a href="#timeline" class="chip"><i class="ri-time-line"></i> Timeline</a>
+               <a href="#backup" class="chip"><i class="ri-refresh-line"></i> Backup Plan</a>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== ACTION PLAN TABLE  (Rubric F format) ====================-->
+      <section class="plan section" id="plan">
+         <span class="section__label">Action Plan</span>
+         <h2 class="section__title">
+            Closing <span>My Gaps</span>
+         </h2>
+         <p class="section__intro container">
+            Each goal answers a numbered gap (G1 to G5) from my Skills Assessment. I do one main task at a time, because I have about 4 hours a week.
+         </p>
+
+         <div class="table__container container">
+            <div class="table__wrapper">
+               <table class="table">
+                  <thead>
+                     <tr>
+                        <th>Area</th>
+                        <th>Goal</th>
+                        <th>Action</th>
+                        <th>Expected Evidence</th>
+                        <th>Timeline</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     <tr>
+                        <td class="table__area"><i class="ri-tools-line"></i> Skills to develop</td>
+                        <td>Write safer PHP code (<strong>G2</strong>)</td>
+                        <td>Fix my Smart Inventory System: hash all passwords, use prepared statements for every query with user input, and add a login check to every admin page</td>
+                        <td>Before and after code screenshots</td>
+                        <td>Jan to Feb 2027</td>
+                     </tr>
+                     <tr>
+                        <td class="table__area"><i class="ri-book-2-line"></i> Learning activities</td>
+                        <td>Learn how common web attacks work (<strong>G1</strong>)</td>
+                        <td>Finish the Apprentice-level labs for SQL injection, authentication, access control and cross-site scripting in PortSwigger Web Security Academy</td>
+                        <td>Lab progress screenshot and one page of notes for each topic</td>
+                        <td>Mar to May 2027</td>
+                     </tr>
+                     <tr>
+                        <td class="table__area"><i class="ri-award-line"></i> Certifications / courses</td>
+                        <td>Understand network traffic (<strong>G3</strong>)</td>
+                        <td>Complete one free Cisco Networking Academy beginner course, then capture my own website traffic in Wireshark</td>
+                        <td>Course badge or certificate, and one labelled screenshot of the traffic</td>
+                        <td>Jun to Jul 2027</td>
+                     </tr>
+                     <tr>
+                        <td class="table__area"><i class="ri-flask-line"></i> Practical experience</td>
+                        <td>Complete and report my first security test (<strong>G1, G5</strong>)</td>
+                        <td>Scan a local copy of my inventory system with OWASP ZAP, check it against the OWASP Top 10, fix the high and medium risks, then test again</td>
+                        <td>A short report with the risk level, proof and fix for each finding</td>
+                        <td>Aug to Oct 2027</td>
+                     </tr>
+                     <tr>
+                        <td class="table__area"><i class="ri-folder-user-line"></i> Portfolio development</td>
+                        <td>Show my security work to employers (<strong>G4</strong>)</td>
+                        <td>Write one Python script that checks a website for missing security headers, and publish it on GitHub with two project write-ups</td>
+                        <td>GitHub page with three items</td>
+                        <td>Nov to Dec 2027</td>
+                     </tr>
+                     <tr>
+                        <td class="table__area"><i class="ri-group-line"></i> Professional activities</td>
+                        <td>Meet people in the field and get work experience (<strong>G1, G2</strong>)</td>
+                        <td>Apply to at least five web development internships, ask about secure coding tasks, and join one beginner-friendly security event or competition</td>
+                        <td>Application list, internship offer letter and event participation record</td>
+                        <td>During 2027</td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== CERTIFICATIONS ====================-->
+      <section class="certs section" id="certs">
+         <span class="section__label">Certifications</span>
+         <h2 class="section__title">
+            Certification <span>Roadmap</span>
+         </h2>
+         <p class="section__intro container">
+            I have no security certificate yet, so I start with free learning. Paid exams come later, when I can afford them.
+         </p>
+
+         <!-- Change the badge when you make progress: status--done / status--progress / status--planned -->
+         <div class="cert__container container grid">
+            <article class="cert__card">
+               <span class="status status--planned">Planned</span>
+               <i class="ri-bug-line cert__icon"></i>
+               <h3 class="cert__title">Web Security Academy</h3>
+               <p class="cert__text">PortSwigger · Free. Practical labs on web attacks, which helps close G1, my biggest gap.</p>
+            </article>
+            <article class="cert__card">
+               <span class="status status--planned">Planned</span>
+               <i class="ri-router-line cert__icon"></i>
+               <h3 class="cert__title">Beginner Networking Course</h3>
+               <p class="cert__text">Cisco Networking Academy · Free. Gives me the network basics I need for G3.</p>
+            </article>
+            <article class="cert__card">
+               <span class="status status--planned">Planned</span>
+               <i class="ri-award-line cert__icon"></i>
+               <h3 class="cert__title">Certified in Cybersecurity (CC)</h3>
+               <p class="cert__text">ISC2 · Paid exam, only if I can afford it. It is entry level and needs no work experience (ISC2, 2026).</p>
+            </article>
+            <article class="cert__card">
+               <span class="status status--planned">Planned</span>
+               <i class="ri-medal-line cert__icon"></i>
+               <h3 class="cert__title">Burp Suite Certified Practitioner</h3>
+               <p class="cert__text">PortSwigger · Paid exam, after I start working. It proves practical web testing skills for my selected career.</p>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== TOOLS ====================-->
+      <section class="tools section" id="tools">
+         <span class="section__label">Tools</span>
+         <h2 class="section__title">
+            Tools I Use &amp; <span>Will Learn</span>
+         </h2>
+
+         <div class="duo container grid">
+            <article class="duo__card duo__card--good">
+               <h3 class="duo__title"><i class="ri-checkbox-circle-line"></i> Current Tools</h3>
+               <ul class="services__list">
+                  <li class="services__item">Visual Studio Code</li>
+                  <li class="services__item">XAMPP and MySQL</li>
+                  <li class="services__item">Flutter and Firebase</li>
+                  <li class="services__item">Arduino IDE</li>
+                  <li class="services__item">Grafana and Prometheus</li>
+               </ul>
+            </article>
+
+            <article class="duo__card duo__card--work">
+               <h3 class="duo__title"><i class="ri-seedling-line"></i> Future Learning</h3>
+               <ul class="services__list">
+                  <li class="services__item">Burp Suite Community Edition</li>
+                  <li class="services__item">OWASP ZAP</li>
+                  <li class="services__item">Wireshark</li>
+                  <li class="services__item">Nmap</li>
+                  <li class="services__item">Python for security checks</li>
+               </ul>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== GOALS ====================-->
+      <section class="goals section" id="goals">
+         <span class="section__label">Goals</span>
+         <h2 class="section__title">
+            Short &amp; <span>Long Term</span>
+         </h2>
+
+         <div class="duo container grid">
+            <article class="duo__card">
+               <h3 class="duo__title"><i class="ri-flag-line"></i> Short-Term (2027 to 2028)</h3>
+               <ul class="card__bullets">
+                  <li>Fix the security mistakes in my Smart Inventory System.</li>
+                  <li>Complete my first security test and write a report about it.</li>
+                  <li>Finish my internship in web development.</li>
+                  <li>Graduate and start work as a junior web developer who writes secure code.</li>
+               </ul>
+            </article>
+
+            <article class="duo__card">
+               <h3 class="duo__title"><i class="ri-flag-2-line"></i> Long-Term (3 to 5 years)</h3>
+               <ul class="card__bullets">
+                  <li>Become the person in my team who reviews code for security.</li>
+                  <li>Pass ISC2 CC, then Burp Suite Certified Practitioner.</li>
+                  <li>Move from web developer to Web Application Security Specialist.</li>
+                  <li>Help other junior developers learn secure coding.</li>
+               </ul>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== TIMELINE ====================-->
+      <section class="roadmap section" id="timeline">
+         <span class="section__label">Timeline</span>
+         <h2 class="section__title">
+            My <span>Roadmap</span>
+         </h2>
+
+         <div class="roadmap__container container">
+            <div class="roadmap__item">
+               <span class="roadmap__dot"></span>
+               <span class="roadmap__time">January to May 2027</span>
+               <h3 class="roadmap__title">Build the foundation</h3>
+               <p class="roadmap__text">My inventory system is fixed, and I have finished beginner labs on four common web attacks.</p>
+            </div>
+            <div class="roadmap__item">
+               <span class="roadmap__dot"></span>
+               <span class="roadmap__time">June to December 2027</span>
+               <h3 class="roadmap__title">Practise and get experience</h3>
+               <p class="roadmap__text">I have a networking course badge, my first security test report, a GitHub page and internship experience.</p>
+            </div>
+            <div class="roadmap__item">
+               <span class="roadmap__dot"></span>
+               <span class="roadmap__time">2028 (expected)</span>
+               <h3 class="roadmap__title">Graduate and start as a web developer</h3>
+               <p class="roadmap__text">I work as a junior web developer and use secure coding every day.</p>
+            </div>
+            <div class="roadmap__item">
+               <span class="roadmap__dot"></span>
+               <span class="roadmap__time">2029 to 2032</span>
+               <h3 class="roadmap__title">Move into web application security</h3>
+               <p class="roadmap__text">I pass my certifications, take on more security tasks, and move into my selected career.</p>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== BACKUP PLAN ====================-->
+      <section class="services section" id="backup">
+         <span class="section__label">Backup Plan</span>
+         <h2 class="section__title">
+            Keeping It <span>Realistic</span>
+         </h2>
+         <p class="section__intro container">
+            Plans can change, so I already know what I will do if these problems happen.
+         </p>
+
+         <div class="security__container container grid">
+            <article class="security__card">
+               <i class="ri-time-line security__icon"></i>
+               <h3 class="security__title">If I am too busy</h3>
+               <p class="security__text">During exams or project deadlines, I will drop to 1 hour a week instead of stopping, then move the dates by one month.</p>
+            </article>
+            <article class="security__card">
+               <i class="ri-wallet-3-line security__icon"></i>
+               <h3 class="security__title">If I cannot pay for an exam</h3>
+               <p class="security__text">I will continue with free labs and courses, and use my security report and GitHub page as proof of my skills.</p>
+            </article>
+            <article class="security__card">
+               <i class="ri-briefcase-line security__icon"></i>
+               <h3 class="security__title">If I cannot get a security task</h3>
+               <p class="security__text">I will still take a web development internship, and practise secure coding in the work that I am given.</p>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== PAGE NAVIGATION (prev / next) ====================-->
+      <nav class="page-nav container" aria-label="Portfolio pages">
+         <a href="skills.html" class="page-nav__card page-nav__card--prev">
+            <span class="page-nav__label"><i class="ri-arrow-left-line"></i> Previous</span>
+            <span class="page-nav__title">Skills Assessment</span>
+         </a>
+         <a href="evidence.html" class="page-nav__card page-nav__card--next">
+            <span class="page-nav__label">Next <i class="ri-arrow-right-line"></i></span>
+            <span class="page-nav__title">Evidence</span>
+         </a>
+      </nav>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <h2 class="footer__title">
+            CSA30203 Special Topics in <span>Computer Network Security</span>
+         </h2>
+
+         <div class="footer__content grid">
+            <ul class="footer__links">
+               <li><a href="career.html" class="footer__link">Careers</a></li>
+               <li><a href="skills.html" class="footer__link">Skills</a></li>
+               <li><a href="development.html" class="footer__link">Plan</a></li>
+               <li><a href="evidence.html" class="footer__link">Evidence</a></li>
+               <li><a href="reflection.html" class="footer__link">Reflection</a></li>
+            </ul>
+            <div class="footer__social">
+               <a href="https://github.com/DiboooCollab" target="_blank" rel="noopener" class="footer__social-link" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+               <a href="https://www.linkedin.com/in/muhammad-adib-a70088267/" target="_blank" rel="noopener" class="footer__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+            </div>
+         </div>
+
+         <span class="footer__copy">
+            &#169; <span id="footer-year"></span> Muhammad Adib (081884). Individual E-Portfolio.
+         </span>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <!--=============== SCROLLREVEAL ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="description" content="Supporting evidence and references for Muhammad Adib's e-portfolio.">
+   <meta name="robots" content="index, follow">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.jpg" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Evidence | Adib E-Portfolio</title>
+</head>
+<body>
+
+   <!-- READING PROGRESS BAR -->
+   <div class="progress" id="progress"></div>
+
+   <!--==================== HEADER & NAV ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="index.html" class="nav__logo">Muhammad Adib <span>081884</span></a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li><a href="index.html" class="nav__link">Home</a></li>
+               <li><a href="career.html" class="nav__link">Career Exploration</a></li>
+               <li><a href="skills.html" class="nav__link">Skills Assessment</a></li>
+               <li><a href="development.html" class="nav__link">Development Plan</a></li>
+               <li><a href="evidence.html" class="nav__link">Evidence</a></li>
+               <li><a href="reflection.html" class="nav__link">Reflection</a></li>
+            </ul>
+
+            <!-- Close -->
+            <button class="nav__close" id="nav-close" aria-label="Close menu">
+               <i class="ri-close-large-line"></i>
+            </button>
+         </div>
+
+         <!-- Toggle -->
+         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <i class="ri-menu-line"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!-- CUSTOM CURSOR -->
+      <div class="cursor" id="cursor"></div>
+
+      <!--==================== PAGE HERO ====================-->
+      <section class="page-hero section">
+         <div class="blob-small"></div>
+         <div class="blob-small"></div>
+
+         <div class="page-hero__container container">
+            <span class="page-hero__count">05 <span>/ 06</span></span>
+            <h1 class="page-hero__title">Supporting <span>Evidence</span></h1>
+            <p class="page-hero__intro">My certificates, my projects, the job adverts I compared, and the sources behind the facts in this portfolio.</p>
+
+            <!-- On this page -->
+            <div class="chips">
+               <a href="#gallery" class="chip"><i class="ri-gallery-line"></i> Evidence Gallery</a>
+               <a href="#courses" class="chip"><i class="ri-book-2-line"></i> My Courses</a>
+               <a href="#profile" class="chip"><i class="ri-file-user-line"></i> My Profile</a>
+               <a href="#references" class="chip"><i class="ri-links-line"></i> References</a>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== EVIDENCE GALLERY  (Rubric H) ====================-->
+      <section class="gallery section" id="gallery">
+         <span class="section__label">Evidence Gallery</span>
+         <h2 class="section__title">
+            Proof, <span>Not Promises</span>
+         </h2>
+         <p class="section__intro container">
+            Filter by type. Click an image to enlarge it.
+         </p>
+
+         <!-- Filter buttons: data-filter must match the cards' data-category -->
+         <div class="filters container">
+            <button class="filter filter--active" data-filter="all">All</button>
+            <button class="filter" data-filter="certificate">Certificates</button>
+            <button class="filter" data-filter="project">Projects</button>
+            <button class="filter" data-filter="security">Security Review</button>
+            <button class="filter" data-filter="job">Job Ads</button>
+            <button class="filter" data-filter="industry">Industry &amp; Bodies</button>
+         </div>
+
+         <div class="gallery__container container grid">
+            <!-- 1. CERTIFICATE: MALAYSIA TESTING CUP -->
+            <article class="gallery__card" data-category="certificate">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/cert-testing-cup.png" alt="Malaysia Testing Cup certificate of participation for Muhammad Adib Noorazman">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Certificate of participation</span>
+                  <h3 class="gallery__title">Malaysia Testing Cup 2026</h3>
+                  <p class="gallery__text">I took part in the online Pre-Qualifier to the World's Best Tester Competition on 14 November 2026, organised by the Malaysian Software Testing Board. Looking for faults in software is close to the work of a security tester.</p>
+                  <a href="assets/img/evidence/cert-testing-cup.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 2. CERTIFICATE: DIGITAL ENTREPRENEURSHIP EXAM -->
+            <article class="gallery__card" data-category="certificate">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/cert-digital-exam.png" alt="Professional Certification in Digital Entrepreneurship for Muhammad Adib bin Noorazman">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Professional certificate</span>
+                  <h3 class="gallery__title">Digital Entrepreneurship: Exam Passed</h3>
+                  <p class="gallery__text">Awarded by the CCSD Council on 29 September 2023 after I passed the exam. It is not a security certificate, but it shows that I can prepare for and pass a professional exam.</p>
+                  <a href="assets/img/evidence/cert-digital-exam.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 3. CERTIFICATE: DIGITAL ENTREPRENEURSHIP TRAINING -->
+            <article class="gallery__card" data-category="certificate">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/cert-digital-training.png" alt="Certificate of completion for the KPT-PACE digital entrepreneurship training">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Certificate of completion</span>
+                  <h3 class="gallery__title">KPT-PACE Digital Entrepreneurship Training</h3>
+                  <p class="gallery__text">Five days of training with GKK Consultants in September 2023. It supports my web development goal, because a website must also serve the needs of a business.</p>
+                  <a href="assets/img/evidence/cert-digital-training.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 4. PARCEL SYSTEM -->
+            <article class="gallery__card" data-category="project">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/parcel-system.png" alt="Parcel System login, admin dashboard and student dashboard screens">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Mobile project</span>
+                  <h3 class="gallery__title">Parcel System</h3>
+                  <p class="gallery__text">Flutter and Firebase app from CSD20103. The login, admin and student screens show my work with authentication and user roles.</p>
+                  <a href="assets/img/evidence/parcel-system.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 5. INVENTORY DASHBOARD -->
+            <article class="gallery__card" data-category="project">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/inventory-dashboard.png" alt="Smart Inventory System admin dashboard with stock totals">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Web project</span>
+                  <h3 class="gallery__title">Smart Inventory System: Dashboard</h3>
+                  <p class="gallery__text">PHP and MySQL system built with a project partner. My original database was corrupted, so this screenshot shows the original code with sample data.</p>
+                  <a href="assets/img/evidence/inventory-dashboard.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 6. INVENTORY ORDERS -->
+            <article class="gallery__card" data-category="project">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/inventory-orders.png" alt="Smart Inventory System order list with sample data">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Web project</span>
+                  <h3 class="gallery__title">Smart Inventory System: Orders</h3>
+                  <p class="gallery__text">Lists orders from the database, with view, status and delete actions. It shows my PHP and database skills. All names and orders are sample data.</p>
+                  <a href="assets/img/evidence/inventory-orders.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 7. PET FEEDER -->
+            <article class="gallery__card" data-category="project">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/pet-feeder-use-case.png" alt="Use case diagram of the Smart Pet Feeder for admin and staff">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">IoT team project</span>
+                  <h3 class="gallery__title">Smart Pet Feeder</h3>
+                  <p class="gallery__text">Original use case diagram from our project report, showing what the admin and staff can each do. The original system was corrupted, so the demo was rebuilt from the report with sample data.</p>
+                  <a href="assets/img/evidence/pet-feeder-use-case.png" target="_blank" class="gallery__link">View original diagram <i class="ri-external-link-line"></i></a>
+                  <a href="smart-feeder.html" target="_blank" class="gallery__link">Open rebuilt demo <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 8. INVENTORY LOGIN -->
+            <article class="gallery__card" data-category="security">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/inventory-login.png" alt="Smart Inventory System login page">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Security review</span>
+                  <h3 class="gallery__title">Login Page: Looks Fine, But Not Safe</h3>
+                  <p class="gallery__text">The screen looks normal, but the code behind it saves the password in a cookie and puts user input straight into the SQL query. This is my evidence for gap G2, and the first thing I will fix.</p>
+                  <a href="assets/img/evidence/inventory-login.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 9. JOB ADVERT: WEB DEVELOPMENT -->
+            <article class="gallery__card" data-category="job">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/job-web-developer.png" alt="UpGrowth job advertisement for a junior frontend developer">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Job advertisement · My first step</span>
+                  <h3 class="gallery__title">Frontend Developer, Junior · UpGrowth</h3>
+                  <p class="gallery__text">Kuala Lumpur, hybrid. It welcomes fresh graduates and asks for HTML, CSS and JavaScript, which I already use. I still need to learn React or Vue. Viewed on 20 December 2026.</p>
+                  <a href="assets/img/evidence/job-web-developer.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 10. JOB ADVERT: SECURITY -->
+            <article class="gallery__card" data-category="job">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/job-security.png" alt="CS Malaysia job advertisement for an entry-level penetration tester">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Job advertisement · My security direction</span>
+                  <h3 class="gallery__title">SNOC L1 (Penetration Tester) · CS Malaysia</h3>
+                  <p class="gallery__text">Cyberjaya. It asks for basic exposure to penetration testing and good communication. This shows me that learning the basics, gap G1, can open a first security job. Viewed on 20 December 2026.</p>
+                  <a href="assets/img/evidence/job-security.png" target="_blank" class="gallery__link">View full <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+
+            <!-- 11. ISC2 -->
+            <article class="gallery__card" data-category="industry">
+               <div class="gallery__img">
+                  <img src="assets/img/evidence/isc2-cc.png" alt="ISC2 Certified in Cybersecurity web page">
+               </div>
+               <div class="gallery__data">
+                  <span class="gallery__type">Certification requirement</span>
+                  <h3 class="gallery__title">ISC2 Certified in Cybersecurity</h3>
+                  <p class="gallery__text">An entry-level certificate that needs no work experience, so it is realistic for a student like me.</p>
+                  <a href="https://www.isc2.org/certifications/cc" target="_blank" class="gallery__link">Open website <i class="ri-external-link-line"></i></a>
+               </div>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== COURSES (scrolling marquee) ====================-->
+      <section class="testimonials section" id="courses">
+         <span class="section__label">My Courses</span>
+         <h2 class="section__title">
+            What I've <span>Studied</span>
+         </h2>
+         <p class="section__intro container">
+            Courses that support my career plan. Hover to pause.
+         </p>
+
+         <div class="testimonials__container grid">
+            <div class="testimonials__content">
+               <article class="testimonials__card course__card">
+                  <span class="course__code">CSA30203</span>
+                  <h3 class="testimonials__name">Special Topics in Computer Network Security</h3>
+                  <p class="testimonials__description">How attacks reach a system, and how security connects to my future career.</p>
+               </article>
+               <article class="testimonials__card course__card">
+                  <span class="course__code">CSD20103</span>
+                  <h3 class="testimonials__name">Mobile Application Framework</h3>
+                  <p class="testimonials__description">Building a mobile app with login, user roles and a cloud database.</p>
+               </article>
+               <article class="testimonials__card course__card">
+                  <span class="course__code">CSW34003</span>
+                  <h3 class="testimonials__name">Cloud Computing</h3>
+                  <p class="testimonials__description">Monitoring a system with Prometheus and Grafana dashboards.</p>
+               </article>
+               <article class="testimonials__card course__card">
+                  <span class="course__code">CSF30103</span>
+                  <h3 class="testimonials__name">Social and Professional Ethics</h3>
+                  <p class="testimonials__description">Acting responsibly as a computing professional, including respect for other people's systems and data.</p>
+               </article>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== PROFILE ====================-->
+      <section class="profile section" id="profile">
+         <span class="section__label">My Profile</span>
+         <h2 class="section__title">
+            Find Me <span>Online</span>
+         </h2>
+
+         <div class="evidence__buttons container">
+            <a href="https://www.linkedin.com/in/muhammad-adib-a70088267/" target="_blank" rel="noopener" class="button"><span>LinkedIn Profile</span><i class="ri-linkedin-box-line"></i></a>
+            <a href="https://github.com/DiboooCollab" target="_blank" rel="noopener" class="button button--outline"><span>GitHub</span><i class="ri-github-line"></i></a>
+         </div>
+      </section>
+
+      <!--==================== REFERENCES (APA 7th) ====================-->
+      <section class="references-section section" id="references">
+         <span class="section__label">References</span>
+         <h2 class="section__title">
+            <span>Sources</span> I Used
+         </h2>
+
+         <div class="references container">
+            <ol class="references__list">
+               <li>CS Malaysia. (n.d.). <em>SNOC L1 (Penetration tester)</em> [Job advertisement]. Indeed. Retrieved December 20, 2026, from https://malaysia.indeed.com/cmp/Cs-Malaysia/jobs?jk=09016ab0b508b178</li>
+               <li>Indeed Malaysia. (n.d.). <em>L1 – SOC analyst</em> [Job advertisement]. Retrieved December 20, 2026, from https://malaysia.indeed.com/viewjob?jk=ab021d5ca4b41e67</li>
+               <li>Infosecurity Magazine. (2025). <em>Skills shortages trump headcount as critical cyber challenge</em>. https://www.infosecurity-magazine.com/news/skills-shortages-headcount-2025/</li>
+               <li>ISC2. (2026). <em>CC – Certified in Cybersecurity</em>. https://www.isc2.org/certifications/cc</li>
+               <li>Mayer Brown. (2024, December 19). <em>Malaysia's new Cyber Security Act 2024 – A summary and brief comparative analysis</em>. https://www.mayerbrown.com/en/insights/publications/2024/12/malaysias-new-cyber-security-act-2024-a-summary-and-brief-comparative-analysis</li>
+               <li>National Cyber Security Agency. (n.d.). <em>Cyber Security Act 2024 [Act 854]</em>. Retrieved December 20, 2026, from https://www.nacsa.gov.my/act854.php</li>
+               <li>OWASP Foundation. (2025). <em>OWASP Top 10:2025</em>. https://owasp.org/Top10/2025/0x00_2025-Introduction/</li>
+               <li>Simply Data. (n.d.). <em>Career opportunities: L1 network and security analyst</em> [Job advertisement]. Retrieved December 20, 2026, from https://www.simplydata.com.my/career/</li>
+               <li>TNG Digital. (n.d.). <em>Specialist, cloud security</em> [Job advertisement]. Retrieved December 20, 2026, from https://www.tngdigital.com.my/careers/job/811/</li>
+               <li>UpGrowth. (n.d.). <em>Frontend developer, junior</em> [Job advertisement]. Retrieved December 20, 2026, from https://upgrowthhr.teamtailor.com/jobs/7559345-frontend-developer-junior?ittk=A5ZB5PQIRG</li>
+               <li>Veracode. (2026). <em>2026 GenAI code security report: AI is writing more of your code but security hasn't caught up</em>. https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk</li>
+               <li>Verizon Business. (2026). <em>2026 data breach investigations report</em>. https://www.verizon.com/business/resources/T1ae/reports/2026-dbir-data-breach-investigations-report.pdf</li>
+            </ol>
+         </div>
+      </section>
+
+      <!--==================== LIGHTBOX (enlarged image) ====================-->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+         <button class="lightbox__close" id="lightbox-close" aria-label="Close image"><i class="ri-close-large-line"></i></button>
+         <img src="" alt="" class="lightbox__img" id="lightbox-img">
+      </div>
+
+      <!--==================== PAGE NAVIGATION (prev / next) ====================-->
+      <nav class="page-nav container" aria-label="Portfolio pages">
+         <a href="development.html" class="page-nav__card page-nav__card--prev">
+            <span class="page-nav__label"><i class="ri-arrow-left-line"></i> Previous</span>
+            <span class="page-nav__title">Development Plan</span>
+         </a>
+         <a href="reflection.html" class="page-nav__card page-nav__card--next">
+            <span class="page-nav__label">Next <i class="ri-arrow-right-line"></i></span>
+            <span class="page-nav__title">Reflection</span>
+         </a>
+      </nav>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <h2 class="footer__title">
+            CSA30203 Special Topics in <span>Computer Network Security</span>
+         </h2>
+
+         <div class="footer__content grid">
+            <ul class="footer__links">
+               <li><a href="career.html" class="footer__link">Careers</a></li>
+               <li><a href="skills.html" class="footer__link">Skills</a></li>
+               <li><a href="development.html" class="footer__link">Plan</a></li>
+               <li><a href="evidence.html" class="footer__link">Evidence</a></li>
+               <li><a href="reflection.html" class="footer__link">Reflection</a></li>
+            </ul>
+
+            <div class="footer__social">
+               <a href="https://github.com/DiboooCollab" target="_blank" rel="noopener" class="footer__social-link" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+               <a href="https://www.linkedin.com/in/muhammad-adib-a70088267/" target="_blank" rel="noopener" class="footer__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+            </div>
+         </div>
+
+         <span class="footer__copy">
+            &#169; <span id="footer-year"></span> Muhammad Adib (081884). Individual E-Portfolio.
+         </span>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <!--=============== SCROLLREVEAL ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+</html>

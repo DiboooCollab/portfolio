@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Smart Pet Feeder | Rebuilt demo</title>
+   <style>
+      :root{ --ink:#14213d; --soft:#5b6880; --line:#d5deea; --bg:#edf2f8; --card:#fff; --main:#1f4fa3; --food:#f0a202; --low:#c8321f; --ok:#1d7a4c; }
+      *{ box-sizing:border-box; margin:0; }
+      body{ font:16px/1.5 "Segoe UI", system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+      button, input, select{ font:inherit; color:inherit; }
+      button{ cursor:pointer; }
+      :focus-visible{ outline:3px solid var(--food); outline-offset:2px; }
+      [hidden]{ display:none !important; }
+
+      .demo{ background:var(--ink); color:#fff; text-align:center; padding:8px 16px; font-size:14px; }
+      .demo a{ color:#ffd27a; }
+      .btn{ border:0; border-radius:8px; padding:10px 16px; background:var(--main); color:#fff; font-weight:600; }
+      .btn:hover{ background:#173d80; }
+      .btn--light{ background:#e3ebf7; color:var(--main); }
+      .btn--light:hover{ background:#cfdcf0; }
+      .btn:disabled{ opacity:.5; cursor:not-allowed; }
+
+      /* Login */
+      .login{ min-height:calc(100vh - 38px); display:grid; place-items:center; padding:24px 16px; }
+      .login__box{ width:100%; max-width:400px; background:var(--card); border-radius:16px; padding:32px; border:1px solid var(--line); }
+      .login h1{ font-size:28px; line-height:1.2; margin-bottom:6px; }
+      .login p{ color:var(--soft); margin-bottom:20px; }
+      .login .btn{ width:100%; margin-top:10px; }
+
+      /* App */
+      .top{ background:var(--card); border-bottom:1px solid var(--line); }
+      .wrap{ max-width:1080px; margin:0 auto; padding:0 16px; }
+      .top .wrap{ display:flex; flex-wrap:wrap; align-items:center; gap:12px 24px; padding-block:14px; }
+      .brand{ font-weight:700; font-size:20px; margin-right:auto; }
+      .tabs{ display:flex; flex-wrap:wrap; gap:4px; order:3; flex:1 0 100%; }
+      .tab{ border:0; background:none; padding:8px 12px; border-radius:8px; font-weight:600; color:var(--soft); }
+      .tab[aria-current="page"]{ background:#e3ebf7; color:var(--main); }
+      .who{ font-size:14px; color:var(--soft); }
+      main.wrap{ padding-block:28px 60px; }
+      h2{ font-size:26px; margin-bottom:4px; }
+      .lead{ color:var(--soft); margin-bottom:20px; }
+      .card{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+      .card h3{ font-size:18px; margin-bottom:12px; }
+      .two{ display:grid; gap:20px; margin-top:20px; }
+
+      /* Feeder containers */
+      .feeders{ display:grid; gap:20px; }
+      .feeder{ display:grid; grid-template-columns:92px 1fr; gap:18px; align-items:center; }
+      .tank{ height:150px; border:3px solid var(--ink); border-radius:12px 12px 26px 26px; overflow:hidden; display:flex; align-items:flex-end; background:#f7f9fc; }
+      .tank__food{ width:100%; background:var(--food); transition:height .5s; }
+      .tank--low .tank__food{ background:var(--low); }
+      .level{ font-size:34px; font-weight:700; line-height:1; margin:4px 0; }
+      .state{ font-size:14px; font-weight:600; color:var(--ok); margin-bottom:12px; }
+      .state--low{ color:var(--low); }
+      .row{ display:flex; flex-wrap:wrap; gap:8px; }
+
+      table{ width:100%; border-collapse:collapse; font-size:15px; }
+      th, td{ text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
+      th{ font-size:14px; color:var(--soft); }
+      .scroll{ overflow-x:auto; }
+      form{ display:grid; gap:12px; }
+      label{ display:grid; gap:4px; font-size:14px; font-weight:600; }
+      input, select{ width:100%; padding:10px 12px; border:1px solid #b6c3d6; border-radius:8px; background:#fff; font-weight:400; }
+      .alerts{ list-style:none; padding:0; display:grid; gap:8px; font-size:15px; }
+      .alerts li{ border-left:4px solid var(--low); background:#fdf1ef; padding:8px 12px; border-radius:0 8px 8px 0; }
+
+      @media (min-width:760px){
+         .brand{ margin-right:0; }
+         .tabs{ order:0; flex:1; }
+         .feeders{ grid-template-columns:repeat(3, 1fr); }
+         .two{ grid-template-columns:1.6fr 1fr; align-items:start; }
+      }
+      @media (prefers-reduced-motion:reduce){ .tank__food{ transition:none; } }
+   </style>
+</head>
+<body>
+   <div class="demo">Rebuilt demo with sample data. No real device or Telegram bot is connected. <a href="evidence.html">Back to portfolio</a></div>
+
+   <!-- LOGIN -->
+   <section class="login" id="login">
+      <div class="login__box">
+         <h1>Smart Pet Feeder</h1>
+         <p>Feed every cat on time. Choose a role to open the demo.</p>
+         <button class="btn" data-role="Admin">Open as Admin</button>
+         <button class="btn btn--light" data-role="Staff">Open as Staff</button>
+      </div>
+   </section>
+
+   <!-- APP -->
+   <div id="app" hidden>
+      <header class="top">
+         <div class="wrap">
+            <span class="brand">Smart Pet Feeder</span>
+            <nav class="tabs" id="tabs" aria-label="Main"></nav>
+            <span class="who" id="who"></span>
+            <button class="btn btn--light" id="logout">Log out</button>
+         </div>
+      </header>
+
+      <main class="wrap">
+         <!-- Dashboard -->
+         <section data-page="Dashboard">
+            <h2>Food level</h2>
+            <p class="lead">The ultrasonic sensor in each feeder reports how much food is left.</p>
+            <div class="feeders" id="feeders"></div>
+            <div class="two">
+               <div class="card"><h3>Feeding times</h3><div class="scroll"><table id="today"></table></div></div>
+               <div class="card"><h3>Low food alerts</h3><ul class="alerts" id="alerts"></ul></div>
+            </div>
+         </section>
+
+         <!-- Cats -->
+         <section data-page="Cats" hidden>
+            <h2>Cats</h2>
+            <p class="lead">Details of every cat staying at the hotel.</p>
+            <div class="two">
+               <div class="card"><div class="scroll"><table id="cats"></table></div></div>
+               <div class="card" data-only="Admin">
+                  <h3>Register a cat</h3>
+                  <form id="catForm">
+                     <label>Name <input name="name" required maxlength="30"></label>
+                     <label>Breed <input name="breed" required maxlength="30"></label>
+                     <label>Cage <select name="cage"><option>Cage 1</option><option>Cage 2</option><option>Cage 3</option></select></label>
+                     <label>Special diet <input name="diet" maxlength="40" placeholder="None"></label>
+                     <button class="btn">Register cat</button>
+                  </form>
+               </div>
+            </div>
+         </section>
+
+         <!-- Feeding plan -->
+         <section data-page="Feeding plan" hidden>
+            <h2>Feeding plan</h2>
+            <p class="lead">Set when each feeder opens and how much food it gives.</p>
+            <div class="two">
+               <div class="card"><div class="scroll"><table id="plans"></table></div></div>
+               <div class="card">
+                  <h3>Add a feeding time</h3>
+                  <form id="planForm">
+                     <label>Cage <select name="cage"><option>Cage 1</option><option>Cage 2</option><option>Cage 3</option></select></label>
+                     <label>Time <input type="time" name="time" required></label>
+                     <label>Portion (grams) <input type="number" name="portion" min="10" max="100" value="40" required></label>
+                     <button class="btn">Add feeding time</button>
+                  </form>
+               </div>
+            </div>
+         </section>
+
+         <!-- Staff -->
+         <section data-page="Manage staff" hidden>
+            <h2>Manage staff</h2>
+            <p class="lead">Only an admin can register staff.</p>
+            <div class="two">
+               <div class="card"><div class="scroll"><table id="staff"></table></div></div>
+               <div class="card">
+                  <h3>Register staff</h3>
+                  <form id="staffForm">
+                     <label>Name <input name="name" required maxlength="40"></label>
+                     <label>Email <input type="email" name="email" required maxlength="60"></label>
+                     <button class="btn">Register staff</button>
+                  </form>
+               </div>
+            </div>
+         </section>
+      </main>
+   </div>
+
+   <script>
+      // Sample data (kept in memory only, so it resets when the page reloads)
+      const LOW = 20, CAPACITY = 1000 // low level in %, container size in grams
+      const pagesFor = {
+         Admin: ['Dashboard', 'Cats', 'Manage staff'],
+         Staff: ['Dashboard', 'Cats', 'Feeding plan']
+      }
+      const feeders = [{cage:'Cage 1', level:78}, {cage:'Cage 2', level:46}, {cage:'Cage 3', level:16}]
+      const cats = [
+         {name:'Sample Cat A', breed:'British Shorthair', cage:'Cage 1', diet:'None'},
+         {name:'Sample Cat B', breed:'Persian', cage:'Cage 2', diet:'Grain free'},
+         {name:'Sample Cat C', breed:'Domestic Shorthair', cage:'Cage 3', diet:'None'}
+      ]
+      const plans = [
+         {cage:'Cage 1', time:'08:00', portion:40}, {cage:'Cage 2', time:'08:15', portion:35},
+         {cage:'Cage 3', time:'08:30', portion:40}, {cage:'Cage 1', time:'18:00', portion:40}
+      ]
+      const staff = [{name:'Sample Staff 1', email:'staff1@example.com'}, {name:'Sample Staff 2', email:'staff2@example.com'}]
+      const alerts = [{cage:'Cage 3', level:16}]
+      let role = null
+
+      const $ = id => document.getElementById(id)
+
+      // Build elements with textContent, so typed text can never run as code (prevents XSS)
+      const make = (tag, text, className) =>{
+         const el = document.createElement(tag)
+         if(text !== undefined) el.textContent = text
+         if(className) el.className = className
+         return el
+      }
+
+      const fillTable = (id, heads, rows) =>{
+         const head = make('tr'), body = make('tbody'), thead = make('thead')
+         heads.forEach(h => head.append(make('th', h)))
+         thead.append(head)
+         rows.forEach(cells =>{
+            const tr = make('tr')
+            cells.forEach(c => tr.append(make('td', c)))
+            body.append(tr)
+         })
+         $(id).replaceChildren(thead, body)
+      }
+
+      const checkLevel = f =>{ if(f.level < LOW) alerts.unshift({cage:f.cage, level:f.level}) }
+
+      const render = () =>{
+         $('feeders').replaceChildren(...feeders.map(f =>{
+            const low = f.level < LOW
+            const card = make('article', undefined, 'card feeder')
+            const tank = make('div', undefined, 'tank' + (low ? ' tank--low' : ''))
+            const food = make('div', undefined, 'tank__food')
+            food.style.height = f.level + '%'
+            tank.append(food)
+
+            const info = make('div'), row = make('div', undefined, 'row')
+            const feed = make('button', 'Feed 40 g', 'btn'), refill = make('button', 'Refill', 'btn btn--light')
+            feed.disabled = f.level < 4
+            feed.onclick = () =>{ f.level = Math.max(0, f.level - 40 / CAPACITY * 100); checkLevel(f); render() }
+            refill.onclick = () =>{ f.level = 100; render() }
+            row.append(feed, refill)
+            info.append(make('h3', f.cage), make('p', f.level + '%', 'level'),
+               make('p', low ? 'Low, refill needed' : 'Enough food', 'state' + (low ? ' state--low' : '')))
+            if(role === 'Staff') info.append(row)
+            card.append(tank, info)
+            return card
+         }))
+
+         const sorted = [...plans].sort((a, b) => a.time.localeCompare(b.time))
+         const planRows = sorted.map(p => [p.time, p.cage, p.portion + ' g'])
+         fillTable('today', ['Time', 'Cage', 'Portion'], planRows)
+         fillTable('plans', ['Time', 'Cage', 'Portion'], planRows)
+         fillTable('cats', ['Name', 'Breed', 'Cage', 'Special diet'], cats.map(c => [c.name, c.breed, c.cage, c.diet]))
+         fillTable('staff', ['Name', 'Email'], staff.map(s => [s.name, s.email]))
+         $('alerts').replaceChildren(...alerts.slice(0, 4).map(a =>
+            make('li', `${a.cage} is at ${a.level}%. Telegram message to staff (simulated).`)))
+      }
+
+      const openPage = name =>{
+         document.querySelectorAll('[data-page]').forEach(p => p.hidden = p.dataset.page !== name)
+         document.querySelectorAll('.tab').forEach(t =>
+            t.textContent === name ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current'))
+      }
+
+      // Demo only: a real system must check the login and role on the server
+      document.querySelectorAll('[data-role]').forEach(b => b.onclick = () =>{
+         role = b.dataset.role
+         $('login').hidden = true
+         $('app').hidden = false
+         $('who').textContent = role
+         $('tabs').replaceChildren(...pagesFor[role].map(name =>{
+            const t = make('button', name, 'tab')
+            t.onclick = () => openPage(name)
+            return t
+         }))
+         document.querySelectorAll('[data-only]').forEach(el => el.hidden = el.dataset.only !== role)
+         render()
+         openPage('Dashboard')
+      })
+
+      $('logout').onclick = () =>{ role = null; $('app').hidden = true; $('login').hidden = false }
+
+      const onSubmit = (id, save) => $(id).addEventListener('submit', e =>{
+         e.preventDefault()
+         save(Object.fromEntries(new FormData(e.target)))
+         e.target.reset()
+         render()
+      })
+      onSubmit('catForm', d => cats.push({...d, diet: d.diet || 'None'}))
+      onSubmit('planForm', d => plans.push(d))
+      onSubmit('staffForm', d => staff.push(d))
+   </script>
+</body>
+</html>

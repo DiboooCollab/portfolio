@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="description" content="E-portfolio of Muhammad Adib for CSA30203 Special Topics in Computer Network Security.">
+   <meta name="robots" content="index, follow">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.jpg" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+
+   <!--=============== SWIPER CSS ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Home | Adib E-Portfolio</title>
+</head>
+<body>
+
+   <!-- READING PROGRESS BAR -->
+   <div class="progress" id="progress"></div>
+
+   <!--==================== HEADER & NAV ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="index.html" class="nav__logo">Muhammad Adib <span>081884</span></a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li><a href="index.html" class="nav__link">Home</a></li>
+               <li><a href="career.html" class="nav__link">Career Exploration</a></li>
+               <li><a href="skills.html" class="nav__link">Skills Assessment</a></li>
+               <li><a href="development.html" class="nav__link">Development Plan</a></li>
+               <li><a href="evidence.html" class="nav__link">Evidence</a></li>
+               <li><a href="reflection.html" class="nav__link">Reflection</a></li>
+            </ul>
+
+            <!-- Close -->
+            <button class="nav__close" id="nav-close" aria-label="Close menu">
+               <i class="ri-close-large-line"></i>
+            </button>
+         </div>
+
+         <!-- Toggle -->
+         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <i class="ri-menu-line"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!-- CUSTOM CURSOR -->
+      <div class="cursor" id="cursor"></div>
+
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+         <div class="blob-small"></div>
+         <div class="blob-small"></div>
+
+         <div class="home__container container grid">
+            <div class="home__data">
+               <h3 class="home__subtitle">Hello, I'm Muhammad Adib</h3>
+               <h1 class="home__title">Future<br><span id="home-typed"></span></h1>
+
+               <ul class="home__info">
+                  <li><i class="ri-id-card-line"></i> Student ID: 081884</li>
+                  <li><i class="ri-graduation-cap-line"></i> Bachelor of Computer Science (Software Development), Universiti Sultan Zainal Abidin</li>
+               </ul>
+
+               <p class="home__description">
+                  I already know how systems are built. Now I want to learn how they fail, so I can build safer ones.
+               </p>
+
+               <a href="career.html" class="home__button button">
+                  <span>Explore My Portfolio</span>
+                  <i class="ri-arrow-right-line"></i>
+               </a>
+            </div>
+
+            <div class="home__images">
+               <div class="home__box-1"></div>
+               <div class="home__box-2"></div>
+               <div class="home__box-3"></div>
+
+               <!-- CHANGE: your photo -->
+               <img src="assets/img/home-img.webp" alt="Portrait of Muhammad Adib" class="home__img">
+
+               <div class="home__circle">
+                  <span class="home__text" id="home-text">EXPLORE - MORE - LET'S -</span>
+
+                  <a href="#about" class="home__arrow" aria-label="Scroll to About Me">
+                     <i class="ri-arrow-down-line"></i>
+                  </a>
+               </div>
+
+               <div class="blob-big"></div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== ABOUT ME  (Rubric A) ====================-->
+      <section class="about section" id="about">
+         <span class="section__label">About Me</span>
+         <h2 class="section__title">
+            My Background &amp; <span>Career Direction</span>
+         </h2>
+
+         <div class="about__container container grid">
+            <h2 class="about__title">
+               I am a Software Development student at UniSZA. I want to start as a web developer and grow into a <span>Web Application Security Specialist</span>.
+            </h2>
+
+            <div class="about__info">
+               <p class="about__description">
+                  My projects include a mobile parcel app, a web inventory system and a smart pet feeder. When I worked on login pages and admin panels, I mostly cared about making them work. This course made me ask a different question: what could someone do with my system that I did not intend?
+               </p>
+
+               <a href="career.html" class="about__button button">
+                  <span>See Careers I Explored</span>
+                  <i class="ri-arrow-right-line"></i>
+               </a>
+            </div>
+         </div>
+
+         <div class="info__container container grid">
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-graduation-cap-line"></i> Academic Background</h3>
+               <p class="card__text">Bachelor of Computer Science (Software Development), 2026, Semester 5, Universiti Sultan Zainal Abidin.</p>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-heart-3-line"></i> Computing Interests</h3>
+               <ul class="services__list">
+                  <li class="services__item">Web development</li>
+                  <li class="services__item">Web application security</li>
+                  <li class="services__item">Mobile app development</li>
+               </ul>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-code-s-slash-line"></i> Technical Skills</h3>
+               <ul class="services__list">
+                  <li class="services__item">HTML, CSS and JavaScript</li>
+                  <li class="services__item">PHP and MySQL</li>
+                  <li class="services__item">Flutter (Dart) with Firebase</li>
+                  <li class="services__item">Login systems and user roles</li>
+               </ul>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-team-line"></i> Personal Skills</h3>
+               <ul class="services__list">
+                  <li class="services__item">Problem solving</li>
+                  <li class="services__item">Teamwork in group projects</li>
+                  <li class="services__item">Writing clear project reports</li>
+               </ul>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-briefcase-4-line"></i> Type of Work I Enjoy</h3>
+               <p class="card__text">I enjoy building websites that people can really use. I also like finding out why something is wrong, fixing it, and proving that the fix works.</p>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-flag-line"></i> Initial Career Aspiration</h3>
+               <p class="card__text">I want to become a web developer. A website that works but is not safe can still harm its users, so I chose Web Application Security Specialist as my connected security career.</p>
+               <div class="blob-big"></div>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== MY PROJECTS ====================-->
+      <section class="about section" id="projects">
+         <span class="section__label">My Projects</span>
+         <h2 class="section__title">
+            What I Built &amp; <span>What It Taught Me</span>
+         </h2>
+         <p class="section__intro container">
+            Three projects, and one security lesson from each.
+         </p>
+
+         <div class="info__container container grid">
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-smartphone-line"></i> Parcel System</h3>
+               <p class="card__text"><strong>Flutter and Firebase.</strong> A mobile app for a campus parcel room. Admins scan a QR code to add parcels, and students track their own.</p>
+               <ul class="services__list">
+                  <li class="services__item">Two roles: admin and student</li>
+                  <li class="services__item">Firebase Authentication for login</li>
+                  <li class="services__item"><strong>Lesson:</strong> hiding a button is not enough. The database rules must also block the action.</li>
+               </ul>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-store-2-line"></i> Smart Inventory System</h3>
+               <p class="card__text"><strong>PHP and MySQL.</strong> A web system for products, stock, orders and sales, built with a project partner.</p>
+               <ul class="services__list">
+                  <li class="services__item">Separate admin and staff pages</li>
+                  <li class="services__item">Sales and stock data</li>
+                  <li class="services__item"><strong>Lesson:</strong> a login page alone is not security. Passwords must be hashed and user input must never go straight into SQL.</li>
+               </ul>
+               <div class="blob-big"></div>
+            </article>
+
+            <article class="skills__card">
+               <h3 class="skills__title"><i class="ri-cpu-line"></i> Smart Pet Feeder</h3>
+               <p class="card__text"><strong>NodeMCU, sensors and a web system.</strong> A team project for a cat hotel that feeds cats on a schedule and sends a Telegram alert when food is low.</p>
+               <ul class="services__list">
+                  <li class="services__item">Ultrasonic sensor and servo motor</li>
+                  <li class="services__item"><strong>Lesson:</strong> a device connected to Wi-Fi also needs protection, not only the website.</li>
+               </ul>
+               <div class="blob-big"></div>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== PORTFOLIO MAP (explore the pages) ====================-->
+      <section class="map section" id="map">
+         <span class="section__label">Start Exploring</span>
+         <h2 class="section__title">
+            My <span>Career Journey</span> Map
+         </h2>
+         <p class="section__intro container">
+            Five stops. Pick any one, or follow them in order.
+         </p>
+
+         <div class="map__container container grid">
+            <a href="career.html" class="map__card">
+               <span class="map__number">02</span>
+               <i class="ri-compass-3-line map__icon"></i>
+               <h3 class="map__title">Career Exploration</h3>
+               <p class="map__text">Three security careers, the one I chose, and where it is heading.</p>
+               <span class="map__go">Explore <i class="ri-arrow-right-up-line"></i></span>
+            </a>
+
+            <a href="skills.html" class="map__card">
+               <span class="map__number">03</span>
+               <i class="ri-bar-chart-box-line map__icon"></i>
+               <h3 class="map__title">Skills Assessment</h3>
+               <p class="map__text">What I can already do, and the gaps I still need to close.</p>
+               <span class="map__go">Explore <i class="ri-arrow-right-up-line"></i></span>
+            </a>
+
+            <a href="development.html" class="map__card">
+               <span class="map__number">04</span>
+               <i class="ri-road-map-line map__icon"></i>
+               <h3 class="map__title">Development Plan</h3>
+               <p class="map__text">My roadmap: goals, certifications, tools and timeline.</p>
+               <span class="map__go">Explore <i class="ri-arrow-right-up-line"></i></span>
+            </a>
+
+            <a href="evidence.html" class="map__card">
+               <span class="map__number">05</span>
+               <i class="ri-folder-shield-2-line map__icon"></i>
+               <h3 class="map__title">Evidence</h3>
+               <p class="map__text">Certificates, projects, job ads and references.</p>
+               <span class="map__go">Explore <i class="ri-arrow-right-up-line"></i></span>
+            </a>
+
+            <a href="reflection.html" class="map__card">
+               <span class="map__number">06</span>
+               <i class="ri-chat-heart-line map__icon"></i>
+               <h3 class="map__title">Reflection</h3>
+               <p class="map__text">What I learned and the first step I am committing to.</p>
+               <span class="map__go">Explore <i class="ri-arrow-right-up-line"></i></span>
+            </a>
+         </div>
+      </section>
+
+      <!--==================== PAGE NAVIGATION (prev / next) ====================-->
+      <nav class="page-nav container" aria-label="Portfolio pages">
+
+         <a href="career.html" class="page-nav__card page-nav__card--next">
+            <span class="page-nav__label">Next <i class="ri-arrow-right-line"></i></span>
+            <span class="page-nav__title">Career Exploration</span>
+         </a>
+      </nav>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container grid">
+         <h2 class="footer__title">
+            CSA30203 Special Topics in <span>Computer Network Security</span>
+         </h2>
+
+         <div class="footer__content grid">
+            <ul class="footer__links">
+               <li><a href="career.html" class="footer__link">Careers</a></li>
+               <li><a href="skills.html" class="footer__link">Skills</a></li>
+               <li><a href="development.html" class="footer__link">Plan</a></li>
+               <li><a href="evidence.html" class="footer__link">Evidence</a></li>
+               <li><a href="reflection.html" class="footer__link">Reflection</a></li>
+            </ul>
+            <div class="footer__social">
+               <a href="https://github.com/DiboooCollab" target="_blank" rel="noopener" class="footer__social-link" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+               <a href="https://www.linkedin.com/in/muhammad-adib-a70088267/" target="_blank" rel="noopener" class="footer__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+            </div>
+         </div>
+
+         <span class="footer__copy">
+            &#169; <span id="footer-year"></span> Muhammad Adib (081884). Individual E-Portfolio.
+         </span>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <!--=============== SCROLLREVEAL ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+
+   <!--=============== TYPED JS ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+</html>
